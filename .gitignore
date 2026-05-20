@@ -79,6 +79,7 @@
 !/rms/
 !/renderdoc/
 !/cloudcompare/
+!/calibre
 !/openscreen/
 !/QGIS/
 !/n8n/
@@ -91,6 +92,7 @@
 !/sbox/
 !/quietshrink/
 !/mailchimp/
+
 
 # Step 5: Inside each software dir, ignore everything (including dotfiles)
 /gimp/*
