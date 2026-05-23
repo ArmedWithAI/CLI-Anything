@@ -61,12 +61,36 @@ async function buildSketchFile(sketch, outputPath) {
 
 function loadTokens(specTokensPath, cliTokensPath, specDir) {
   const defaultTokensPath = path.resolve(__dirname, '..', 'tokens', 'default.json');
+  const tokensDir = path.resolve(__dirname, '..', 'tokens');
   let tokensPath = defaultTokensPath;
 
+  const isSafePath = (p, base) => {
+    try {
+      const realP = fs.existsSync(p) ? fs.realpathSync(p) : path.resolve(p);
+      const realBase = fs.realpathSync(base);
+      const relative = path.relative(realBase, realP);
+      if (path.isAbsolute(relative)) return false;
+      return !relative.startsWith('..' + path.sep) && relative !== '..';
+    } catch (e) {
+      return false;
+    }
+  };
+
   if (cliTokensPath) {
-    tokensPath = path.resolve(cliTokensPath);
+    const resolved = path.resolve(cliTokensPath);
+    // Allow if in tokens dir or local to specDir
+    if (isSafePath(resolved, tokensDir) || (specDir && isSafePath(resolved, path.resolve(specDir)))) {
+      tokensPath = resolved;
+    } else {
+      console.warn(`Unsafe tokens path ignored: ${cliTokensPath}`);
+    }
   } else if (specTokensPath) {
-    tokensPath = path.resolve(specDir, specTokensPath);
+    const resolved = path.resolve(specDir, specTokensPath);
+    if (isSafePath(resolved, path.resolve(specDir))) {
+      tokensPath = resolved;
+    } else {
+      console.warn(`Unsafe spec tokens path ignored: ${specTokensPath}`);
+    }
   }
 
   if (!fs.existsSync(tokensPath)) {
