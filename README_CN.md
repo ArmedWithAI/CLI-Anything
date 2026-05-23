@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/icon.png" alt="" width="64" style="vertical-align: middle;">&nbsp; CLI-Anything: 让所有软件都能被 Agent 驱动</h1>
+﻿<h1 align="center"><img src="assets/icon.png" alt="" width="64" style="vertical-align: middle;">&nbsp; CLI-Anything: 让所有软件都能被 Agent 驱动</h1>
 
 <p align="center">
   <strong>今天的软件为人而生👨‍💻，明天的用户是 Agent🤖<br>
@@ -639,12 +639,19 @@ CLI-Anything 适用于任何有代码库的软件 —— 不限领域，不限�
 <td align="center">✅ 50+</td>
 </tr>
 <tr>
+<td align="center"><strong>📓 <a href="joplin/agent-harness/">Joplin</a></strong></td>
+<td>笔记与待办</td>
+<td><code>cli-anything-joplin</code></td>
+<td>Joplin 终端 CLI 子进程</td>
+<td align="center">✅ 131</td>
+</tr>
+<tr>
 <td align="center" colspan="4"><strong>合计</strong></td>
-<td align="center"><strong>✅ 1,824</strong></td>
+<td align="center"><strong>✅ 1,955</strong></td>
 </tr>
 </table>
 
-> 全部 1,824 项测试 **100% 通过** - 1,318 项单元测试 + 487 项端到端测试 + 19 项 Node.js 测试。
+> 全部 1,955 项测试 **100% 通过** - 1,318 项单元测试 + 487 项端到端测试 + 19 项 Node.js 测试。
 
 ---
 
@@ -678,8 +685,9 @@ nsight-graphics 51 passed ✅   (46 unit/CLI + 5 local e2e)
 unrealinsights 50 passed  ✅   (49 unit + 1 e2e, 9 backend-gated e2e skipped)
 sketch         19 passed  ✅   (19 jest, Node.js)
 3mf            50 passed  ✅   (50 unit)
+joplin        134 passed  ✅   (107 unit + 27 e2e, 1 skipped on Windows)
 ──────────────────────────────────────────────────────────────────────────────
-TOTAL        1,824 passed  ✅   100% pass rate
+TOTAL        1,955 passed  ✅   100% pass rate
 ```
 
 ---
@@ -739,6 +747,7 @@ cli-anything/
 ├── 🎵 audacity/agent-harness/           # Audacity CLI（161 项测试）
 ├── 📄 libreoffice/agent-harness/        # LibreOffice CLI（158 项测试）
 ├── 📚 zotero/agent-harness/             # Zotero CLI（新增，支持文献导入）
+├── 📓 joplin/agent-harness/             # Joplin CLI（131 测试：104 单元 + 27 e2e）
 ├── 📹 obs-studio/agent-harness/         # OBS Studio CLI（153 项测试）
 ├── 🎞️ kdenlive/agent-harness/           # Kdenlive CLI（155 项测试）
 ├── 🎬 shotcut/agent-harness/            # Shotcut CLI（154 项测试）

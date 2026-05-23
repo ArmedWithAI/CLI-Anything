@@ -652,6 +652,7 @@ cli-anything/
 ├── 📞 zoom/agent-harness/               # Zoom CLI (22テスト)
 ├── 📐 drawio/agent-harness/             # Draw.io CLI (138テスト)
 ├── ✨ anygen/agent-harness/             # AnyGen CLI (50テスト)
+├── 📓 joplin/agent-harness/             # Joplin CLI (118テスト、新規)
 └── 🟩 nsight-graphics/agent-harness/    # Nsight Graphics CLI (40テスト)
 ```
 
