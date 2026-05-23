@@ -47,7 +47,7 @@ CLI-Anything: Bridging the Gap Between AI Agents and the World's Software</stron
 
 ## 📰 News
 
-> Thanks to all invaluable efforts from the community! More updates continuously on the way everyday..
+> Thanks to all invaluable efforts from the community! More updates are continuously on the way every day.
 
 - **2026-05-20** 🎛️ **Rekordbox CLI** merged (#252) with guarded SQLCipher write paths, backup-required forced writes, smoke coverage, and root skill sync. 📚 **Calibre CLI** merged (#223) with library/search/metadata/conversion/export workflows, 41 unit tests, real-Calibre E2E evidence, and root skill validation. 🧊 **3MF CLI** merged (#209) with mesh inspection, hole resizing, repair, comparison, and preserved triangle attributes. 🎙️ **MiniMax CLI** merged (#189) with chat/TTS workflows, JSON-safe model/voice listing, REPL quote handling, and smoke/E2E coverage. 🎮 **UEAtelier** joined the registry (#297) as an Unreal Editor MCP self-extension workbench with a Python CLI proxy.
 
